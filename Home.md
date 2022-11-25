@@ -8,4 +8,4 @@ Are you ready?  [Here We Go!](https://github.com/yudong-0222/killeffect-wait/wik
 
 
 ## Else
- - [ ] **NULL**
+ * [Precauions](https://github.com/yudong-0222/killeffect-wait/wiki/precautions)
