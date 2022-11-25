@@ -16,7 +16,12 @@
 + **學習Java**
 
 ```java
-    OK
+public class Sh1ba {
+  public static void main(String[] args) {
+    System.out.println("Go Fuck learning");
+  }
+}
+
 ```
     
 + 學習C++
