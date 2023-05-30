@@ -27,9 +27,10 @@ public class Sh1ba {
 + 學習C++
 ```cpp
 #include <bits/stdc++.h>
-using namespac std;
+using namespace std;
 
 int main() {
-  cout << "學習啦幹";
+  cout << "學習啦幹" << "\n";
+//你不會想要寫在此處呼叫一個 main();
 }
 ```
