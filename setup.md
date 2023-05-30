@@ -1,5 +1,6 @@
 ## Setup
-  1. **Download **the all files in to your computer. _**Because this plugin need you to compile yourself.**_
+  1. **Download **the all files in to your computer.     
+_**Because this plugin need you to compile yourself.**_
    **YOU HAVE TO COMPILE THE PLUGIN BY THESE FILES!** 
 ## After You compiled
   2. Put the plugin's jar into your server's folder. (Path: yourserver/plugin
